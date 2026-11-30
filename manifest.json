@@ -1,0 +1,17 @@
+{
+  "name": "TecnoMóvil Express",
+  "short_name": "TecnoMóvil",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070a18",
+  "theme_color": "#070a18",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/mozeoxgame-a11y/TecnoMovil-Express/02748b29a8a35e9594e885c6bd84037cbec90fd0/file_00000000389c8210a3f50c7911e31321.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
